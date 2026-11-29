@@ -1,5 +1,3 @@
-# Kuples
-
 # KUPLES
 
 ### Your Story. Our Craft. A Gift to Remember.
