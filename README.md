@@ -1,2 +1,2 @@
 # Kuples
-KO-QRE — Creator Growth Platform
+KUPLES – Premium Digital Gifting Studio
